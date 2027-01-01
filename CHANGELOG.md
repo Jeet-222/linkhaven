@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.8.1
+- Settings now shows who made LinkHaven and which version you have.
+
 ## 1.8.0
 - Notes are a stack of cards you can flip through.
 - Play a music folder, with shuffle and a playlist. Sound keeps playing when a tab closes.

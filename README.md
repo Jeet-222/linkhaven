@@ -2,6 +2,8 @@
 
 A calm glass dashboard for your browser: links, bookmarks, notes, to-dos, downloads and focus sounds in one place. It opens from the toolbar icon and, if you like, in every new tab.
 
+**Made by [Jeet Ghosh](https://github.com/Jeet-222)**
+
 ![LinkHaven home screen](docs/screenshot.jpg)
 
 <sub>All pictures on this page show sample data. Site names and icons belong to their owners, who are not connected with LinkHaven.</sub>
@@ -152,3 +154,5 @@ See [CHANGELOG.md](CHANGELOG.md).
 ## License
 
 Free to use, at home or at work. Selling LinkHaven, or sharing changed versions of it, is not allowed. See [LICENSE](LICENSE). This page offers the finished extension; it is not an open-source project.
+
+© 2026-2027 Jeet Ghosh
