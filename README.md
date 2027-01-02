@@ -18,7 +18,7 @@ A calm glass dashboard for your browser: links, bookmarks, notes, to-dos, downlo
 | **Bookmarks bar** | Your browser's own bookmarks bar, folders included. It follows every change you make in the browser. |
 | **Workspaces** | The coloured buttons at the top. One click opens all the pages of a project. |
 | **My Links** | Choose which links show here, or let it show the newest ones. |
-| **Quick Access** | Large icons for the sites you open most. Drag them into any order. |
+| **Quick Access** | Large icons for the sites you open most. The one you opened last comes first. You can also drag them. |
 | **To Do** | Add tasks, tick them off and see your progress. |
 | **Notes** | A stack of cards. Flip through with the arrows, the mouse wheel or the arrow keys. |
 | **Downloads** | Your latest files. Click one to open it, or show it in its folder. |

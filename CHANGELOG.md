@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.9.0
+- Quick Access puts the link you opened last first, then the one before it, and so on.
+
 ## 1.8.1
 - Settings now shows who made LinkHaven and which version you have.
 
